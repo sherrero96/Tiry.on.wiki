@@ -1,8 +1,8 @@
 To add some functionality, the first thing you have to do is to make a clone of the current repository.
 
 ```bash
-git clone https://github.com/sherrero96/Tiny.on.git
-cd Tyny.on
+git clone https://github.com/sherrero96/Tiry.on.git
+cd Tiry.on
 git pull
 git checkout -b [name_of_your_new_branch]
 ```
