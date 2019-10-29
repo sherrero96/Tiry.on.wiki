@@ -16,4 +16,7 @@ git push origin [name_of_your_new_breanch]
 
 With this you are uploading your code to the web, but without being added at the moment to the master branch.
 When you have uploaded your code working and with the tests done, make a pull request to add to the master branch. **Important**, check that the pull request you make is about the Tyni.on project and not about the teacher's URL_shortener.
+**Make sure that when you make the pull request the base and the comparison look like this:**
+![How to pull request](https://imgur.com/JhABKbo)
+
 
