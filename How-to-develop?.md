@@ -18,7 +18,7 @@ With this you are uploading your code to the web, but without being added at the
 When you have uploaded your code working and with the tests done, make a pull request to add to the master branch. **Important**, check that the pull request you make is about the Tyni.on project and not about the teacher's URL_shortener.
 **Make sure that when you make the pull request the base and the compare look like this:**
 
-![How to pull request](https://photos.app.goo.gl/YYZRxTEaxDjcHH2u5)
+![How to pull request](https://i.ibb.co/cFDdkth/Sin-t-tulo.png)
 
 
 
